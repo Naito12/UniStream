@@ -2,6 +2,12 @@
 
 **UniStream** est une application multimédia unifiée (**Windows Desktop**, **Android Mobile/Tablette** et **Android TV**) qui rassemble vos serveurs **Plex**, **Kavita**, **Suwayomi**, **Radarr**, **Sonarr** et **OPDS** au sein d'une interface moderne personnalisable, avec synchronisation automatique via **Google Drive**.
 
+> **Télécharger la dernière version (`v1.0.0`) :** [Accéder aux Releases GitHub](https://github.com/Naito12/UniStream/releases/latest)
+>
+> - **Windows (Installeur)** : [`UniStream-v1.0.0-Windows-Setup.exe`](https://github.com/Naito12/UniStream/releases/download/v1.0.0/UniStream-v1.0.0-Windows-Setup.exe)
+> - **Windows (Portable)** : [`UniStream-v1.0.0-Windows-Portable.zip`](https://github.com/Naito12/UniStream/releases/download/v1.0.0/UniStream-v1.0.0-Windows-Portable.zip)
+> - **Android Mobile, Tablette & Android TV** : [`UniStream-v1.0.0-Android.apk`](https://github.com/Naito12/UniStream/releases/download/v1.0.0/UniStream-v1.0.0-Android.apk)
+
 ---
 
 ## Versions & Plateformes (`v1.0.0`)
