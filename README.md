@@ -1,6 +1,6 @@
 # UniStream
 
-**UniStream** est une application multimédia unifiée (**Windows Desktop**, **Android Mobile/Tablette** et **Android TV**) qui rassemble vos serveurs **Plex**, **Kavita**, **Suwayomi**, **Radarr**, **Sonarr** et **OPDS** au sein d'une interface moderne personnalisable, avec synchronisation automatique via **Google Drive**.
+**UniStream** est une application multimédia unifiée (**Windows Desktop**, **Android Mobile/Tablette** et **Android TV**) qui rassemble vos serveurs **Plex**, **Jellyfin**, **Kavita**, **Suwayomi**, **Radarr**, **Sonarr** et **OPDS** au sein d'une interface moderne personnalisable, avec synchronisation automatique via **Google Drive**.
 
 > **Télécharger la dernière version (`v1.0.0`) :** [Accéder aux Releases GitHub](https://github.com/Naito12/UniStream/releases/latest)
 >
@@ -23,7 +23,7 @@
 ## Fonctionnalités principales
 
 ### Univers & Sagas unifiés
-- Regroupement automatique par franchise/collection (et organisation manuelle personnalisée) réunissant sur une seule page toutes les séries (saisons & épisodes), films/OAV (**Plex**) et mangas/chapitres (**Kavita**).
+- Regroupement automatique par franchise/collection (et organisation manuelle personnalisée) réunissant sur une seule page toutes les séries (saisons & épisodes), films/OAV (**Plex** et/ou **Jellyfin**, utilisables seuls ou fusionnés simultanément) et mangas/chapitres (**Kavita**).
 - Épinglage d'univers favoris, personnalisation des titres/résumés et masquage des éléments indésirables.
 
 ### Synchronisation Google Drive automatique
@@ -32,7 +32,7 @@
 - Accès rapide au compte Google (avatar, synchronisation manuelle, changement de compte) directement depuis la barre supérieure.
 
 ### Lecture Vidéo & Manga dédiée
-- **Vidéo (Plex)** : Direct Play et transcodage HLS, sélection des pistes audio et sous-titres, vitesse de lecture, format d'image, reprise et synchronisation de la progression avec Plex.
+- **Vidéo (Plex & Jellyfin)** : Direct Play et transcodage HLS, sélection des pistes audio et sous-titres, vitesse de lecture, format d'image, saut d'intro/générique, reprise et synchronisation de la progression (connexion à **Plex**, **Jellyfin**, ou **les deux en même temps** avec bibliothèques fusionnées).
 - **Manga / Scans (Kavita & OPDS)** : 4 modes de lecture (**Manga D→G**, **Classique G→D**, **Webtoon**, **Double Page**), zoom, thèmes de fond (Noir OLED, Gris sombre, Sépia), préchargement des pages et synchronisation de lecture.
 
 ### Recherche & Acquisition intégrées
@@ -46,7 +46,7 @@
 
 ## Architecture du projet
 
-- **`:core`** — Modèles partagés, clients API (Plex, Kavita, Radarr, Sonarr, Suwayomi) et moteur de synchronisation Google Drive.
+- **`:core`** — Modèles partagés, clients API (Plex, Jellyfin, Kavita, Radarr, Sonarr, Suwayomi) et moteur de synchronisation Google Drive.
 - **`:desktop`** — Application Windows Desktop (Compose Multiplatform + FFmpeg/JavaCV).
 - **`:app`** — Application Android Mobile, Tablette et Android TV (Jetpack Compose + Media3/ExoPlayer + Room/DataStore).
 
