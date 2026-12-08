@@ -2,21 +2,21 @@
 
 **UniStream** est une application multimédia unifiée (**Windows Desktop**, **Android Mobile/Tablette** et **Android TV**) qui rassemble vos serveurs **Plex**, **Jellyfin**, **Kavita**, **Suwayomi**, **Radarr**, **Sonarr** et **OPDS** au sein d'une interface moderne personnalisable, avec synchronisation automatique via **Google Drive**.
 
-> **Télécharger la dernière version (`v1.0.0`) :** [Accéder aux Releases GitHub](https://github.com/Naito12/UniStream/releases/latest)
+> **Télécharger la dernière version (`v1.2.1`) :** [Accéder aux Releases GitHub](https://github.com/Naito12/UniStream/releases/latest)
 >
-> - **Windows (Installeur)** : [`UniStream-v1.0.0-Windows-Setup.exe`](https://github.com/Naito12/UniStream/releases/download/v1.0.0/UniStream-v1.0.0-Windows-Setup.exe)
-> - **Windows (Portable)** : [`UniStream-v1.0.0-Windows-Portable.zip`](https://github.com/Naito12/UniStream/releases/download/v1.0.0/UniStream-v1.0.0-Windows-Portable.zip)
-> - **Android Mobile, Tablette & Android TV** : [`UniStream-v1.0.0-Android.apk`](https://github.com/Naito12/UniStream/releases/download/v1.0.0/UniStream-v1.0.0-Android.apk)
+> - **Windows (Installeur)** : [`UniStream-v1.2.1-Windows-Setup.exe`](https://github.com/Naito12/UniStream/releases/download/v1.2.1/UniStream-v1.2.1-Windows-Setup.exe)
+> - **Windows (Portable)** : [`UniStream-v1.2.1-Windows-Portable.zip`](https://github.com/Naito12/UniStream/releases/download/v1.2.1/UniStream-v1.2.1-Windows-Portable.zip)
+> - **Android Mobile, Tablette & Android TV** : [`UniStream-v1.2.1-Android.apk`](https://github.com/Naito12/UniStream/releases/download/v1.2.1/UniStream-v1.2.1-Android.apk)
 
 ---
 
-## Versions & Plateformes (`v1.0.0`)
+## Versions & Plateformes (`v1.2.1`)
 
 | Plateforme | Version | Technologie | Prérequis | Points forts |
 | :--- | :---: | :--- | :--- | :--- |
-| **Windows Desktop** | `1.0.0` | Kotlin • Compose Desktop (JVM 17) | Windows 10 / 11 (64 bits) | Lecteur vidéo FFmpeg/JavaCV, lecteur manga, raccourcis clavier & souris personnalisables, synchronisation Google Drive |
-| **Android Mobile & Tablette** | `1.0.0` | Kotlin • Jetpack Compose Material 3 | Android 8.0+ (API 26+) | Lecteur Media3/ExoPlayer, gestes tactiles, lecteur manga (Manga, Classique, Webtoon, Double Page), hors-ligne, OPDS, synchro Google Drive |
-| **Android TV / Google TV** | `1.0.0` | Kotlin • Compose for TV | Android TV 8.0+ (API 26+) | Inclus dans l'application Android, navigation télécommande D-Pad, lecteur vidéo ExoPlayer & lecteur manga Double Page |
+| **Windows Desktop** | `1.2.1` | Kotlin • Compose Desktop (JVM 17) | Windows 10 / 11 (64 bits) | Lecteur vidéo FFmpeg/JavaCV (Auto-Skip, aperçu timeline, transcodage auto), lecteur manga, profils natifs Plex/Jellyfin/Kavita + PIN, mode hors-ligne complet, synchro Google Drive |
+| **Android Mobile & Tablette** | `1.2.1` | Kotlin • Jetpack Compose Material 3 | Android 8.0+ (API 26+) | Lecteur Media3/ExoPlayer (Auto-Skip, aperçu 16:9, transcodage auto), lecteur manga, profils + PIN, bibliothèque hors-ligne, calendrier & téléchargements, OPDS, synchro Google Drive |
+| **Android TV / Google TV** | `1.2.1` | Kotlin • Compose for TV | Android TV 8.0+ (API 26+) | Inclus dans l'APK universel, navigation télécommande D-Pad optimisée, aperçu timeline & scrub à la télécommande, profils + saisie PIN numérique, téléchargements hors-ligne |
 
 ---
 
@@ -31,8 +31,15 @@
 - Synchronisation automatique et transparente des univers personnalisés et règles entre vos appareils **Windows** et **Android** via le dossier privé d'application Google Drive (`drive.appdata`).
 - Accès rapide au compte Google (avatar, synchronisation manuelle, changement de compte) directement depuis la barre supérieure.
 
+### Profils multi-utilisateurs natifs & Sécurité PIN
+- Importation directe des profils natifs **Plex Home** et **Jellyfin** avec **création / liaison automatique d'un compte Kavita dédié** pour isoler la progression vidéo et manga de chaque membre.
+- Écran de sélection *« Qui regarde ? »*, protection par **code PIN à 4 chiffres** (saisie tactile, clavier ou touches numériques 0–9 de la télécommande TV), option **« Mémoriser le code PIN »** dans le menu Compte Google et thème d'accent personnel par profil.
+
+### Mode Hors-Ligne complet (Windows, Android & Android TV)
+- Téléchargement local des films, épisodes et chapitres manga (avec jaquettes en cache) et lecture 100 % hors-ligne depuis la **Bibliothèque hors-ligne** intégrée au menu Compte Google.
+
 ### Lecture Vidéo & Manga dédiée
-- **Vidéo (Plex & Jellyfin)** : Direct Play et transcodage HLS, sélection des pistes audio et sous-titres, vitesse de lecture, format d'image, saut d'intro/générique, reprise et synchronisation de la progression (connexion à **Plex**, **Jellyfin**, ou **les deux en même temps** avec bibliothèques fusionnées).
+- **Vidéo (Plex & Jellyfin)** : Direct Play et transcodage HLS avec **bascule Transcodage automatique**, **Auto-Skip Intro & Générique de fin** (avec marqueurs colorés sur la barre de lecture), **aperçu miniature 16:9** au survol/scrub (souris, tactile et télécommande TV), pistes audio/sous-titres, vitesse et format d'image.
 - **Manga / Scans (Kavita & OPDS)** : 4 modes de lecture (**Manga D→G**, **Classique G→D**, **Webtoon**, **Double Page**), zoom, thèmes de fond (Noir OLED, Gris sombre, Sépia), préchargement des pages et synchronisation de lecture.
 
 ### Recherche & Acquisition intégrées
